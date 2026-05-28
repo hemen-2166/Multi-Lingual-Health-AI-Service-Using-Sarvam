@@ -1,6 +1,6 @@
 # Environment Files
 .env
-.env*
+.env.*
 !.env.example
 frontend/.env.local
 backend/.env
@@ -13,10 +13,25 @@ ENV/
 __pycache__/
 *.py[cod]
 *$py.class
+*.pyo
+*.pyd
 .pytest_cache/
 .mypy_cache/
 .ruff_cache/
-*.pyc
+pip-wheel-metadata/
+.pytest_cache/
+.python-version
+.venv/
+venv/
+__pypackages__/
+instance/
+htmlcov/
+.coverage
+.coverage.*
+coverage.xml
+nosetests.xml
+pip-log.txt
+pip-delete-this-directory.txt
 
 # Node & Frontend Build Outputs
 node_modules/
@@ -26,6 +41,12 @@ dist/
 build/
 .cache/
 tsconfig.tsbuildinfo
+.pnp/
+.pnp.js
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+pnpm-debug.log*
 
 # OS & IDE Files
 .DS_Store
@@ -41,10 +62,18 @@ Thumbs.db
 # Logs & Temp Files
 *.log
 debug-*.log
-backend/scratch/
-scratch/
-temp/
 tmp/
+temp/
+scratch/
+backend/scratch/
 
-# Custom Binaries & Presentations (Generated)
+# Generated files and binaries
 *.pptx
+*.pem
+*.p12
+
+# Local tool/runtime files
+*.env.local
+*.env.development
+*.env.test
+*.env.production
